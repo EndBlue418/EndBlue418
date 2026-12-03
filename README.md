@@ -36,5 +36,5 @@
 </picture>
 
 <div align="center">
-<sub>Ciallo～ ✳ thanks for visiting!</sub>
+<sub>Ciallo～ &#x2733;&#xFE0E; thanks for visiting!</sub>
 </div>
